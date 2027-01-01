@@ -1,0 +1,6 @@
+{
+  "name": "QuantumLab",
+  "description": "quantumlab.ai.studio — Coming Soon",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
